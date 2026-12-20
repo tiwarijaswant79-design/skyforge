@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible software, data, or documentation issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe expected and actual behavior.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: UAV / hardware platform
+    validations:
+      required: false
+  - type: input
+    id: versions
+    attributes:
+      label: Software versions
+    validations:
+      required: false
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or evidence
+      description: Remove credentials, personal data, and sensitive locations.
