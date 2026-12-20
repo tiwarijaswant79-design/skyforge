@@ -1,0 +1,31 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build and environment
+build/
+dist/
+.cache/
+.venv/
+__pycache__/
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.h
+credentials.h
+config.local.*
+*.pem
+*.key
+
+# Logs / temp
+*.log
+tmp/
+temp/
+
+# Private mission exports - review before committing
+private_mission_data/
+restricted_media/
