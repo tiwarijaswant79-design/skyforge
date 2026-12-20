@@ -1,0 +1,68 @@
+SAR DRONE — DETAILS TO CONFIRM BEFORE PUBLIC RELEASE
+====================================================
+
+1. PROJECT AND TEAM
+-------------------
+- Confirm exact project title.
+- Confirm Jaswant Prakash Tiwari's public project role.
+- Add only verified contributors and agreed roles.
+- Obtain permission before publishing names, profiles, or affiliations.
+
+2. PLATFORM
+-----------
+- Exact airframe and frame configuration
+- Flight controller and firmware
+- Motors, ESCs, propellers
+- Battery and power distribution
+- Navigation sensors
+- Payload mounting and total payload mass
+- Ground station and operator equipment
+
+3. PAYLOAD AND COMPUTE
+----------------------
+- Exact camera / sensor model
+- RGB, thermal, or other payload (only what is actually installed)
+- Companion computer, if used
+- Processing location: onboard or ground station
+- Image/video storage and transfer approach
+
+4. SOFTWARE AND COMMUNICATIONS
+------------------------------
+- Ground-control software and version
+- Flight stack and version
+- Companion-computer OS and packages
+- AI model and version, if implemented
+- Dataset source and permission
+- Telemetry and data-link details
+- Mission data format and timestamp source
+
+5. IMPLEMENTATION STATUS
+------------------------
+For each feature, mark Built, Tested, In Progress, Planned, or Not Applicable:
+- Flight platform integration
+- Camera / payload integration
+- Telemetry display
+- Live image/video transfer
+- Mission logging
+- Geotagged observations
+- Computer-vision analysis
+- Human verification workflow
+- Ground-station interface
+- Post-mission report export
+
+6. TEST EVIDENCE
+----------------
+Collect actual prototype photographs, system architecture, hardware inventory,
+authorized controlled-test video, test conditions, flight duration, platform
+configuration, communication observations, image quality results, AI metrics
+(if applicable), and incident / near-miss records.
+
+7. PUBLICATION REVIEW
+---------------------
+- Review aviation rules and site permissions.
+- Confirm contributor permissions and IP ownership.
+- Remove credentials and personal information.
+- Remove sensitive location or mission data.
+- Label simulation, concept art, and mock-ups accurately.
+- Do not imply agency integration, deployment, or certification without proof.
+- Do not claim AI detection is operationally reliable without validation.
