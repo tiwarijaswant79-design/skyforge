@@ -1,0 +1,77 @@
+AUTONOMOUS RESCUE INTELLIGENCE SYSTEM — GITHUB UPLOAD GUIDE
+==========================================================
+
+SUGGESTED REPOSITORY NAME
+-------------------------
+autonomous-rescue-intelligence-sar-drone
+
+GITHUB DESCRIPTION
+------------------
+UAV-based search-and-rescue support project exploring aerial observation,
+situational awareness, and human-reviewed mission intelligence.
+
+SUGGESTED TOPICS
+----------------
+search-and-rescue, sar-drone, uav, drone, robotics, computer-vision,
+disaster-response, aerial-imaging, situational-awareness, humanitarian-tech
+
+CREATE THE REPOSITORY
+---------------------
+1. Sign in to GitHub.
+2. Create a NEW repository with the name above.
+3. Choose Public only after checking contributor permissions and IP terms.
+4. Do NOT initialize with a README, .gitignore, or license; these are included.
+5. Copy the repository URL.
+
+UPLOAD USING GIT
+----------------
+Extract Autonomous_Rescue_Intelligence_SAR_Drone_GitHub.zip.
+Open PowerShell / Terminal inside the extracted folder.
+
+Run:
+
+git init
+git add .
+git commit -m "Initial commit: SAR drone project documentation"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/autonomous-rescue-intelligence-sar-drone.git
+git push -u origin main
+
+Replace YOUR-USERNAME with your GitHub username.
+
+If origin already exists:
+git remote set-url origin https://github.com/YOUR-USERNAME/autonomous-rescue-intelligence-sar-drone.git
+
+GITHUB ABOUT SECTION
+--------------------
+Description:
+UAV-based search-and-rescue support project exploring aerial observation
+and human-reviewed mission intelligence.
+
+Topics:
+search-and-rescue, sar-drone, uav, drone, robotics, computer-vision,
+disaster-response, aerial-imaging, situational-awareness, humanitarian-tech
+
+BEFORE PUBLICATION
+------------------
+[ ] Confirm project title and project-lead role.
+[ ] Add verified team members and agreed roles.
+[ ] Add exact airframe, flight controller, sensor, camera, and payload details.
+[ ] Add actual software source code and dependency versions.
+[ ] Add real prototype images and authorized demonstration evidence.
+[ ] Label renders, simulations, and mock-ups accurately.
+[ ] Add controlled test results and known limitations.
+[ ] Review aviation requirements, permissions, and IP implications.
+[ ] Remove credentials, private keys, personal information, and sensitive locations.
+[ ] Confirm every feature described as implemented has supporting evidence.
+[ ] Choose an open-source license only after contributor and IP review.
+
+SCOPE NOTE
+----------
+This package is a documentation and repository starter. It does not contain
+actual flight-control firmware, autopilot parameters, a trained AI model,
+ground-station application, or hardware wiring diagrams. Add those only from
+the verified project implementation.
+
+AI-generated candidate observations must remain subject to human review.
+This repository is not a flight authorization or certified rescue system.
