@@ -1,0 +1,4 @@
+# SYNTHETIC EXAMPLE ONLY — NOT A REAL FLIGHT OR RESCUE OBSERVATION
+mission_id,observation_id,timestamp_utc,latitude,longitude,observation_type,description,ai_assistance_used,human_verification_status,evidence_file
+demo-mission-001,obs-001,2026-01-01T10:00:00Z,,,area_observation,Synthetic example record only,no,unreviewed,
+demo-mission-001,obs-002,2026-01-01T10:04:00Z,,,candidate_point_of_interest,Synthetic example record only,yes,under_review,
